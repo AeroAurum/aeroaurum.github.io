@@ -5,7 +5,7 @@
   "Director sets each slot with start and end (inclusive, UTC+7).",
   "Active slot = enabled, start <= today <= end; if several, highest priority wins.",
   "No active slot -> fallback (label hero), never auto-pick newest.",
-  "Preview any date with ?date=YYYY-MM-DD."
+  "A date can be simulated locally with ?date=YYYY-MM-DD."
  ],
  "slots": [
   {
@@ -41,7 +41,7 @@
    "priority": 20,
    "start": "2026-12-11",
    "end": "2026-12-25",
-   "window_status": "Draft example (disabled) — Jun to decide",
+   "window_status": "Example slot (disabled) — Jun to decide",
    "artist": "mia",
    "line": "ore-a",
    "title": {
