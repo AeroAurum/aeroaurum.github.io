@@ -1,0 +1,481 @@
+{
+ "note": "Generated from releases.json and videos.json (RSS dates). Editorial news items can be added with type \"notice\".",
+ "items": [
+  {
+   "id": "vid-9H1gG5NJILg",
+   "date": "2026-12-19",
+   "type": "mv",
+   "line": "ore-a",
+   "artist": "mia",
+   "ref": {
+    "video": "9H1gG5NJILg"
+   },
+   "title": {
+    "orig": "MIA (미아) — 문 하나 사이로. | 그 (Where He Sat) [Official MV]"
+   },
+   "source": "YouTube publish date (2026-12-18 PT / 2026-12-19 UTC+8)"
+  },
+  {
+   "id": "rel-mia-2026-12-11",
+   "date": "2026-12-11",
+   "type": "release",
+   "line": "ore-a",
+   "artist": "mia",
+   "ref": {
+    "release": "mia-2026-12-11"
+   },
+   "title": {
+    "en": "Ephemeral Breath — Album"
+   },
+   "source": "release register"
+  },
+  {
+   "id": "vid-B2UnWDHBNog",
+   "date": "2026-12-11",
+   "type": "mv",
+   "line": "ore-a",
+   "artist": "mia",
+   "ref": {
+    "video": "B2UnWDHBNog"
+   },
+   "title": {
+    "orig": "미아 (MIA) — Weightless | Official Music Video"
+   },
+   "source": "YouTube publish date"
+  },
+  {
+   "id": "vid-NvDtlvp-XjQ",
+   "date": "2026-12-10",
+   "type": "mv",
+   "line": "ore-a",
+   "artist": "gyurin",
+   "ref": {
+    "video": "NvDtlvp-XjQ"
+   },
+   "title": {
+    "orig": "규린 (GYURIN) — 소원돌 (Wishing Stone) | Official Music Video"
+   },
+   "source": "YouTube publish date"
+  },
+  {
+   "id": "vid-tA9WBSmF44U",
+   "date": "2026-12-06",
+   "type": "mv",
+   "line": "ore-a",
+   "artist": "chanya",
+   "ref": {
+    "video": "tA9WBSmF44U"
+   },
+   "title": {
+    "orig": "CHANYA (찬야) — The Shadow That Never Wants to Grow Up (자라고 싶지 않은 그림자) Official MV"
+   },
+   "source": "YouTube RSS publish date"
+  },
+  {
+   "id": "vid-I-I3zwnTs0g",
+   "date": "2026-12-06",
+   "type": "short",
+   "line": "ore-a",
+   "artist": "chanya",
+   "ref": {
+    "video": "I-I3zwnTs0g"
+   },
+   "title": {
+    "orig": "촬영 끝! 🍼 CHANYA (찬야)「자라고 싶지 않은 그림자」#Shorts"
+   },
+   "source": "YouTube RSS publish date"
+  },
+  {
+   "id": "vid-kvA6lxzmv3g",
+   "date": "2026-12-05",
+   "type": "mv",
+   "line": "nex-a",
+   "artist": "kotoha",
+   "ref": {
+    "video": "kvA6lxzmv3g"
+   },
+   "title": {
+    "orig": "琴羽 Kotoha — 手のひらまでの風 (Wind to Your Palm) Official MV [NEX-A]"
+   },
+   "source": "YouTube RSS publish date"
+  },
+  {
+   "id": "vid-2yTFl2bGe5s",
+   "date": "2026-12-05",
+   "type": "short",
+   "line": "nex-a",
+   "artist": "kotoha",
+   "ref": {
+    "video": "2yTFl2bGe5s"
+   },
+   "title": {
+    "orig": "手のひらまでの風 ☁️ 琴羽 #Shorts"
+   },
+   "source": "YouTube RSS publish date"
+  },
+  {
+   "id": "vid-xhuCtDiUaiw",
+   "date": "2026-12-04",
+   "type": "mv",
+   "line": "ore-a",
+   "artist": "ranya",
+   "ref": {
+    "video": "xhuCtDiUaiw"
+   },
+   "title": {
+    "orig": "RANYA (란야)「Follow the Light (빛을 따라가)」Official MV"
+   },
+   "source": "YouTube RSS publish date"
+  },
+  {
+   "id": "vid-MO0gjGdlfpg",
+   "date": "2026-12-04",
+   "type": "mv",
+   "line": "nex-a",
+   "artist": "sumine",
+   "ref": {
+    "video": "MO0gjGdlfpg"
+   },
+   "title": {
+    "orig": "澄音 SUMINE「蛍と、管轄外の夜」Official MV"
+   },
+   "source": "YouTube RSS publish date"
+  },
+  {
+   "id": "vid-Gj0M_dhUAvo",
+   "date": "2026-12-04",
+   "type": "mv",
+   "line": "ore-a",
+   "artist": "chanya",
+   "ref": {
+    "video": "Gj0M_dhUAvo"
+   },
+   "title": {
+    "orig": "CHANYA (찬야)「말차의 단맛으로, 마지막엔 날 예뻐해 줘」Official MV"
+   },
+   "source": "YouTube RSS publish date"
+  },
+  {
+   "id": "vid-C0rU6NcQfgI",
+   "date": "2026-12-04",
+   "type": "short",
+   "line": "ore-a",
+   "artist": "chanya",
+   "ref": {
+    "video": "C0rU6NcQfgI"
+   },
+   "title": {
+    "orig": "아~ 해 봐🍵 CHANYA (찬야)「말차의 단맛으로, 마지막엔 날 예뻐해 줘」#Shorts"
+   },
+   "source": "YouTube RSS publish date"
+  },
+  {
+   "id": "vid-2gF28OErPT4",
+   "date": "2026-12-04",
+   "type": "short",
+   "line": "ore-a",
+   "artist": "ranya",
+   "ref": {
+    "video": "2gF28OErPT4"
+   },
+   "title": {
+    "orig": "내 손 잡아 ✨ RANYA (란야)「Follow the Light (빛을 따라가)」#Shorts"
+   },
+   "source": "YouTube RSS publish date"
+  },
+  {
+   "id": "vid-0AkwGIPJxTc",
+   "date": "2026-12-04",
+   "type": "short",
+   "line": "nex-a",
+   "artist": "sumine",
+   "ref": {
+    "video": "0AkwGIPJxTc"
+   },
+   "title": {
+    "orig": "てのひらに、ひとつの光。澄音 SUMINE「蛍と、管轄外の夜」#Shorts"
+   },
+   "source": "YouTube RSS publish date"
+  },
+  {
+   "id": "rel-ranya-2026-12-04",
+   "date": "2026-12-04",
+   "type": "release",
+   "line": "ore-a",
+   "artist": "ranya",
+   "ref": {
+    "release": "ranya-2026-12-04"
+   },
+   "title": {
+    "en": "ABSINTHE — Album"
+   },
+   "source": "release register"
+  },
+  {
+   "id": "vid-LIVZH9ORMe0",
+   "date": "2026-12-01",
+   "type": "short",
+   "line": "ore-a",
+   "artist": "mia",
+   "ref": {
+    "video": "LIVZH9ORMe0"
+   },
+   "title": {
+    "orig": "한숨만 맞춰 볼래. | MIA"
+   },
+   "source": "YouTube RSS publish date"
+  },
+  {
+   "id": "vid-4WcT-t1wR6w",
+   "date": "2026-12-01",
+   "type": "short",
+   "line": "nex-a",
+   "artist": "chika",
+   "ref": {
+    "video": "4WcT-t1wR6w"
+   },
+   "title": {
+    "orig": "見つかっちゃった…！練習中のちか｜青山ちか"
+   },
+   "source": "YouTube RSS publish date"
+  },
+  {
+   "id": "vid-ecm66nL1NCs",
+   "date": "2026-11-30",
+   "type": "short",
+   "line": "nex-a",
+   "artist": "chika",
+   "ref": {
+    "video": "ecm66nL1NCs"
+   },
+   "title": {
+    "orig": "一口食べたら、魔法がはじまるよ｜青山ちか"
+   },
+   "source": "YouTube RSS publish date"
+  },
+  {
+   "id": "vid-G97VKERtauo",
+   "date": "2026-11-30",
+   "type": "short",
+   "line": "ore-a",
+   "artist": "chanya",
+   "ref": {
+    "video": "G97VKERtauo"
+   },
+   "title": {
+    "orig": "나 돌아왔어. | CHANYA"
+   },
+   "source": "YouTube RSS publish date"
+  },
+  {
+   "id": "vid-ZIPiGu_kY8k",
+   "date": "2026-11-29",
+   "type": "short",
+   "line": "ore-a",
+   "artist": "gyurin",
+   "ref": {
+    "video": "ZIPiGu_kY8k"
+   },
+   "title": {
+    "orig": "GYURIN 'Fine' | 괜찮단 말 이제 하지 마"
+   },
+   "source": "YouTube RSS publish date"
+  },
+  {
+   "id": "rel-ellix-2026-11-27",
+   "date": "2026-11-27",
+   "type": "release",
+   "line": "ore-a",
+   "artist": "ellix",
+   "ref": {
+    "release": "ellix-2026-11-27"
+   },
+   "title": {
+    "en": "CLEAN CUT — Album"
+   },
+   "source": "release register"
+  },
+  {
+   "id": "rel-chanya-2026-11-27",
+   "date": "2026-11-27",
+   "type": "release",
+   "line": "ore-a",
+   "artist": "chanya",
+   "ref": {
+    "release": "chanya-2026-11-27"
+   },
+   "title": {
+    "en": "กางเกงหลวมกับต้มยำ — Single"
+   },
+   "source": "release register"
+  },
+  {
+   "id": "rel-chanya-2026-11-20",
+   "date": "2026-11-20",
+   "type": "release",
+   "line": "ore-a",
+   "artist": "chanya",
+   "ref": {
+    "release": "chanya-2026-11-20"
+   },
+   "title": {
+    "en": "I'M BACK — Album"
+   },
+   "source": "release register"
+  },
+  {
+   "id": "rel-gyurin-2026-11-16",
+   "date": "2026-11-16",
+   "type": "release",
+   "line": "ore-a",
+   "artist": "gyurin",
+   "ref": {
+    "release": "gyurin-2026-11-16"
+   },
+   "title": {
+    "en": "RIVER — Album"
+   },
+   "source": "release register"
+  },
+  {
+   "id": "rel-kaehimi-2026-11-13",
+   "date": "2026-11-13",
+   "type": "release",
+   "line": "ore-a",
+   "artist": "kaehimi",
+   "ref": {
+    "release": "kaehimi-2026-11-13"
+   },
+   "title": {
+    "en": "LEAVE IT BLANK — Album"
+   },
+   "source": "release register"
+  },
+  {
+   "id": "rel-gyurin-2026-10-31",
+   "date": "2026-10-31",
+   "type": "release",
+   "line": "ore-a",
+   "artist": "gyurin",
+   "ref": {
+    "release": "gyurin-2026-10-31"
+   },
+   "title": {
+    "en": "Chayeon — Single"
+   },
+   "source": "release register"
+  },
+  {
+   "id": "rel-chanya-2026-10-31",
+   "date": "2026-10-31",
+   "type": "release",
+   "line": "ore-a",
+   "artist": "chanya",
+   "ref": {
+    "release": "chanya-2026-10-31"
+   },
+   "title": {
+    "en": "おばけのせい — Single"
+   },
+   "source": "release register"
+  },
+  {
+   "id": "rel-chanya-2026-10-23",
+   "date": "2026-10-23",
+   "type": "release",
+   "line": "ore-a",
+   "artist": "chanya",
+   "ref": {
+    "release": "chanya-2026-10-23"
+   },
+   "title": {
+    "en": "ビタミンC — Album"
+   },
+   "source": "release register"
+  },
+  {
+   "id": "rel-chanya-2026-10-07",
+   "date": "2026-10-07",
+   "type": "release",
+   "line": "ore-a",
+   "artist": "chanya",
+   "ref": {
+    "release": "chanya-2026-10-07"
+   },
+   "title": {
+    "en": "SMART — Album"
+   },
+   "source": "release register"
+  },
+  {
+   "id": "rel-chanya-2026-10-01",
+   "date": "2026-10-01",
+   "type": "release",
+   "line": "ore-a",
+   "artist": "chanya",
+   "ref": {
+    "release": "chanya-2026-10-01"
+   },
+   "title": {
+    "en": "馬鹿じゃないわけじゃない — Album"
+   },
+   "source": "release register"
+  },
+  {
+   "id": "rel-chanya-2026-09-21",
+   "date": "2026-09-21",
+   "type": "release",
+   "line": "ore-a",
+   "artist": "chanya",
+   "ref": {
+    "release": "chanya-2026-09-21"
+   },
+   "title": {
+    "en": "わたし、甘くない — Album"
+   },
+   "source": "release register"
+  },
+  {
+   "id": "rel-gyurin-2026-09-14",
+   "date": "2026-09-14",
+   "type": "release",
+   "line": "ore-a",
+   "artist": "gyurin",
+   "ref": {
+    "release": "gyurin-2026-09-14"
+   },
+   "title": {
+    "en": "깃 — Album"
+   },
+   "source": "release register"
+  },
+  {
+   "id": "rel-chanya-2026-09-11",
+   "date": "2026-09-11",
+   "type": "release",
+   "line": "ore-a",
+   "artist": "chanya",
+   "ref": {
+    "release": "chanya-2026-09-11"
+   },
+   "title": {
+    "en": "172 — Single"
+   },
+   "source": "release register"
+  },
+  {
+   "id": "rel-kaehimi-2026-09-07",
+   "date": "2026-09-07",
+   "type": "release",
+   "line": "ore-a",
+   "artist": "kaehimi",
+   "ref": {
+    "release": "kaehimi-2026-09-07"
+   },
+   "title": {
+    "en": "Erosion (侵蝕) — Single"
+   },
+   "source": "release register"
+  }
+ ]
+}

@@ -1,0 +1,373 @@
+{
+ "generated": "2026-12-06 19:14 (UTC+7)",
+ "lines": [
+  {
+   "id": "ore-a",
+   "name": "ORE-A",
+   "city": "Seoul",
+   "symbol": "assets/brand/line-ore-a.svg",
+   "color": "#2563FF",
+   "status": "active",
+   "tagline": {
+    "en": "Clear, clean, polished.",
+    "ko": null,
+    "ja": null
+   },
+   "tagline_status": "待确认 (worldview copy)"
+  },
+  {
+   "id": "nex-a",
+   "name": "NEX-A",
+   "city": "Tokyo",
+   "symbol": "assets/brand/line-nex-a.svg",
+   "color": "#1E2A5A",
+   "status": "active",
+   "tagline": {
+    "ja": "空と風と、ひとつの光。",
+    "en": null,
+    "ko": null
+   },
+   "tagline_status": "待确认 (worldview copy)"
+  },
+  {
+   "id": "c-lav",
+   "name": "C-LAV",
+   "city": null,
+   "symbol": "assets/brand/line-c-lav.svg",
+   "color": "#7A0B16",
+   "status": "teaser",
+   "tagline": {
+    "en": "The door is always slightly open.",
+    "ko": null,
+    "ja": null
+   },
+   "tagline_status": "待确认 (derived from RHEA rule; needs RHEA check)"
+  }
+ ],
+ "artists": [
+  {
+   "id": "chanya",
+   "line": "ore-a",
+   "unit": "vocal",
+   "name": {
+    "latin": "CHANYA",
+    "ko": "찬야",
+    "ja": null
+   },
+   "sort": 0,
+   "name_status": "confirmed",
+   "portrait": {
+    "src": "assets/img/frames/chanya_tA9WBSmF44U_c.jpg",
+    "source": "Frame at 2.0s of YouTube tA9WBSmF44U (official MV)",
+    "focal": "88% 30%",
+    "focal_mobile": "88% 30%",
+    "ratio": "16:9 source, cropped by object-position only",
+    "edits": "none (no stretch, no face edit, no filter)"
+   },
+   "status": "active",
+   "bio": null,
+   "bio_status": "TBD — no public bio; not shown"
+  },
+  {
+   "id": "gyurin",
+   "line": "ore-a",
+   "unit": "vocal",
+   "name": {
+    "latin": "GYURIN",
+    "ko": "규린",
+    "ja": null
+   },
+   "sort": 1,
+   "name_status": "confirmed",
+   "portrait": {
+    "src": "assets/img/frames/gyurin_BRGv0OUyis0.jpg",
+    "source": "Frame at 34.3s of YouTube BRGv0OUyis0 (official MV)",
+    "focal": "55% 35%",
+    "focal_mobile": "55% 35%",
+    "ratio": "16:9 source, cropped by object-position only",
+    "edits": "none (no stretch, no face edit, no filter)"
+   },
+   "status": "active",
+   "bio": null,
+   "bio_status": "TBD — no public bio; not shown"
+  },
+  {
+   "id": "mia",
+   "line": "ore-a",
+   "unit": "vocal",
+   "name": {
+    "latin": "MIA",
+    "ko": "미아",
+    "ja": null
+   },
+   "sort": 2,
+   "name_status": "confirmed",
+   "portrait": {
+    "src": "assets/img/frames/mia_N-BnjrcnUds.jpg",
+    "source": "Frame at 92.6s of YouTube N-BnjrcnUds (official MV)",
+    "focal": "55% 30%",
+    "focal_mobile": "55% 30%",
+    "ratio": "16:9 source, cropped by object-position only",
+    "edits": "none (no stretch, no face edit, no filter)"
+   },
+   "status": "active",
+   "bio": null,
+   "bio_status": "TBD — no public bio; not shown"
+  },
+  {
+   "id": "kaehimi",
+   "line": "ore-a",
+   "unit": "rap",
+   "name": {
+    "latin": "KAEHIMI",
+    "ko": "카에히미",
+    "ja": "カエヒミ"
+   },
+   "sort": 3,
+   "name_status": "confirmed (memory)",
+   "portrait": {
+    "src": "assets/img/frames/kaehimi_CdO5GQFQW80.jpg",
+    "source": "Frame at 184.8s of YouTube CdO5GQFQW80 (official MV)",
+    "focal": "50% 25%",
+    "focal_mobile": "50% 25%",
+    "ratio": "16:9 source, cropped by object-position only",
+    "edits": "none (no stretch, no face edit, no filter)"
+   },
+   "status": "active",
+   "bio": null,
+   "bio_status": "TBD — no public bio; not shown"
+  },
+  {
+   "id": "ranya",
+   "line": "ore-a",
+   "unit": "rap",
+   "name": {
+    "latin": "RANYA",
+    "ko": "란야",
+    "ja": null
+   },
+   "sort": 4,
+   "name_status": "confirmed",
+   "portrait": {
+    "src": "assets/img/frames/ranya_xhuCtDiUaiw.jpg",
+    "source": "Frame at 150.0s of YouTube xhuCtDiUaiw (official MV)",
+    "focal": "55% 30%",
+    "focal_mobile": "55% 30%",
+    "ratio": "16:9 source, cropped by object-position only",
+    "edits": "none (no stretch, no face edit, no filter)"
+   },
+   "status": "active",
+   "bio": null,
+   "bio_status": "TBD — no public bio; not shown"
+  },
+  {
+   "id": "ellix",
+   "line": "ore-a",
+   "unit": "rap",
+   "name": {
+    "latin": "ELLIX",
+    "ko": "엘릭스",
+    "ja": null
+   },
+   "sort": 5,
+   "name_status": "from public channel title; 待确认",
+   "portrait": {
+    "src": "assets/img/frames/ellix_jjsmOlGuZJo.jpg",
+    "source": "Frame at 49.2s of YouTube jjsmOlGuZJo (official MV)",
+    "focal": "50% 35%",
+    "focal_mobile": "50% 35%",
+    "ratio": "16:9 source, cropped by object-position only",
+    "edits": "none (no stretch, no face edit, no filter)"
+   },
+   "status": "active",
+   "bio": null,
+   "bio_status": "TBD — no public bio; not shown"
+  },
+  {
+   "id": "zean",
+   "line": "ore-a",
+   "unit": "dance",
+   "name": {
+    "latin": "ZEAN",
+    "ko": null,
+    "ja": null
+   },
+   "sort": 6,
+   "name_status": "Hangul not confirmed — Latin only",
+   "portrait": {
+    "src": "assets/img/frames/zean_6_I5XmS2Xwc.jpg",
+    "source": "Frame at 60.2s of YouTube 6_I5XmS2Xwc (official MV)",
+    "focal": "45% 40%",
+    "focal_mobile": "45% 40%",
+    "ratio": "16:9 source, cropped by object-position only",
+    "edits": "none (no stretch, no face edit, no filter)"
+   },
+   "status": "active",
+   "bio": null,
+   "bio_status": "TBD — no public bio; not shown"
+  },
+  {
+   "id": "roxy",
+   "line": "ore-a",
+   "unit": "dance",
+   "name": {
+    "latin": "ROXY",
+    "ko": "록시",
+    "ja": null
+   },
+   "sort": 7,
+   "name_status": "from public channel title; 待确认",
+   "portrait": {
+    "src": "assets/img/frames/roxy_CKNx4FLpLrk.jpg",
+    "source": "Frame at 3.1s of YouTube CKNx4FLpLrk (official MV)",
+    "focal": "50% 28%",
+    "focal_mobile": "50% 28%",
+    "ratio": "16:9 source, cropped by object-position only",
+    "edits": "none (no stretch, no face edit, no filter)"
+   },
+   "status": "active",
+   "bio": null,
+   "bio_status": "TBD — no public bio; not shown"
+  },
+  {
+   "id": "ruke",
+   "line": "ore-a",
+   "unit": "dance",
+   "name": {
+    "latin": "RUKE",
+    "ko": null,
+    "ja": null
+   },
+   "sort": 8,
+   "name_status": "Hangul not confirmed — Latin only",
+   "portrait": {
+    "src": "assets/img/frames/ruke_bEb-vA5oG3s.jpg",
+    "source": "Frame at 38.4s of YouTube bEb-vA5oG3s (official MV)",
+    "focal": "50% 30%",
+    "focal_mobile": "50% 30%",
+    "ratio": "16:9 source, cropped by object-position only",
+    "edits": "none (no stretch, no face edit, no filter)"
+   },
+   "status": "active",
+   "bio": null,
+   "bio_status": "TBD — no public bio; not shown"
+  },
+  {
+   "id": "sumine",
+   "line": "nex-a",
+   "unit": "vocal",
+   "name": {
+    "latin": "SUMINE",
+    "ko": null,
+    "ja": "澄音"
+   },
+   "sort": 9,
+   "name_status": "confirmed",
+   "portrait": {
+    "src": "assets/img/frames/sumine_MO0gjGdlfpg.jpg",
+    "source": "Frame at 169.2s of YouTube MO0gjGdlfpg (official MV)",
+    "focal": "60% 38%",
+    "focal_mobile": "60% 38%",
+    "ratio": "16:9 source, cropped by object-position only",
+    "edits": "none (no stretch, no face edit, no filter)"
+   },
+   "status": "active",
+   "bio": null,
+   "bio_status": "TBD — no public bio; not shown"
+  },
+  {
+   "id": "kotoha",
+   "line": "nex-a",
+   "unit": "vocal",
+   "name": {
+    "latin": "KOTOHA",
+    "ko": null,
+    "ja": "琴羽"
+   },
+   "sort": 10,
+   "name_status": "confirmed",
+   "portrait": {
+    "src": "assets/img/frames/kotoha_kvA6lxzmv3g.jpg",
+    "source": "Frame at 69.1s of YouTube kvA6lxzmv3g (official MV)",
+    "focal": "62% 35%",
+    "focal_mobile": "62% 35%",
+    "ratio": "16:9 source, cropped by object-position only",
+    "edits": "none (no stretch, no face edit, no filter)"
+   },
+   "status": "active",
+   "bio": null,
+   "bio_status": "TBD — no public bio; not shown"
+  },
+  {
+   "id": "chika",
+   "line": "nex-a",
+   "unit": "vocal",
+   "name": {
+    "latin": null,
+    "ko": null,
+    "ja": "青山ちか"
+   },
+   "sort": 11,
+   "name_status": "Latin romanisation not confirmed — original script only",
+   "portrait": {
+    "src": "assets/img/frames/chika_V6npJdFNLDU.jpg",
+    "source": "Frame at 6.0s of YouTube V6npJdFNLDU (official MV)",
+    "focal": "50% 25%",
+    "focal_mobile": "50% 25%",
+    "ratio": "16:9 source, cropped by object-position only",
+    "edits": "none (no stretch, no face edit, no filter)"
+   },
+   "status": "active",
+   "bio": null,
+   "bio_status": "TBD — no public bio; not shown"
+  },
+  {
+   "id": "reiki",
+   "line": "c-lav",
+   "unit": null,
+   "name": {
+    "latin": "REIKI",
+    "ko": null,
+    "ja": "零傀"
+   },
+   "sort": 12,
+   "name_status": "teaser",
+   "portrait": null,
+   "status": "teaser",
+   "bio": null,
+   "bio_status": "TBD — no public bio; not shown"
+  },
+  {
+   "id": "mio",
+   "line": "c-lav",
+   "unit": null,
+   "name": {
+    "latin": "MIO",
+    "ko": null,
+    "ja": null
+   },
+   "sort": 13,
+   "name_status": "teaser",
+   "portrait": null,
+   "status": "teaser",
+   "bio": null,
+   "bio_status": "TBD — no public bio; not shown"
+  },
+  {
+   "id": "rhea",
+   "line": "c-lav",
+   "unit": null,
+   "name": {
+    "latin": "RHEA",
+    "ko": null,
+    "ja": null
+   },
+   "sort": 14,
+   "name_status": "teaser",
+   "portrait": null,
+   "status": "teaser",
+   "bio": null,
+   "bio_status": "TBD — no public bio; not shown"
+  }
+ ]
+}

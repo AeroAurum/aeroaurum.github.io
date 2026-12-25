@@ -1,0 +1,991 @@
+{
+ "generated": "2026-12-06 19:00 (UTC+7)",
+ "releases": [
+  {
+   "id": "mia-2026-12-11",
+   "title": "Ephemeral Breath",
+   "format": "Album",
+   "track_count": 10,
+   "artist": "mia",
+   "line": "ore-a",
+   "release_date": "2026-12-11",
+   "status": "released",
+   "upc": "721900951604",
+   "label": "℗ 2026 AeroAurum",
+   "genre": "R&B/Soul",
+   "links": {
+    "apple_music": "https://music.apple.com/us/album/ephemeral-breath/6842525600",
+    "spotify": "https://open.spotify.com/album/0zRELPXmLwIyGLjKfuE1w5",
+    "youtube_music": "https://music.youtube.com/playlist?list=OLAK5uy_llZIJKuwg3yb4bYaTNYPcRiK2BFDIFEvY",
+    "amazon_music": "https://music.amazon.com/albums/B0HTQL3L72"
+   },
+   "cover": {
+    "src": "assets/img/covers/mia-2026-12-11.jpg",
+    "source": "Apple Music artwork (iTunes lookup 6842525600)",
+    "ratio": "1:1",
+    "crop": "none (full square)"
+   },
+   "tracks": [
+    {
+     "no": 1,
+     "title": "Inhale, Hold",
+     "ms": 221252
+    },
+    {
+     "no": 2,
+     "title": "Almost Touching",
+     "ms": 192527
+    },
+    {
+     "no": 3,
+     "title": "Where He Sat",
+     "ms": 205383
+    },
+    {
+     "no": 4,
+     "title": "Dissonance (불협화음)",
+     "ms": 237259
+    },
+    {
+     "no": 5,
+     "title": "Before the Thaw",
+     "ms": 207400
+    },
+    {
+     "no": 6,
+     "title": "3 PM Corner",
+     "ms": 176728
+    },
+    {
+     "no": 7,
+     "title": "Pendulum",
+     "ms": 235689
+    },
+    {
+     "no": 8,
+     "title": "Weightless",
+     "ms": 165820
+    },
+    {
+     "no": 9,
+     "title": "Lingering Heat",
+     "ms": 240056
+    },
+    {
+     "no": 10,
+     "title": "Unravel Me",
+     "ms": 52462
+    }
+   ],
+   "version": "v1",
+   "review": "released 2026-12-11; links and cover verified 2026-12-25 (store pages HTTP 200)",
+   "checked": "2026-12-25 (UTC+8)"
+  },
+  {
+   "id": "ranya-2026-12-04",
+   "title": "ABSINTHE",
+   "format": "Album",
+   "track_count": 10,
+   "artist": "ranya",
+   "line": "ore-a",
+   "release_date": "2026-12-04",
+   "status": "released",
+   "upc": "700074687168",
+   "label": "℗ 2026 AeroAurum",
+   "genre": "R&B/Soul",
+   "links": {
+    "apple_music": "https://music.apple.com/th/album/absinthe/6837623803"
+   },
+   "cover": {
+    "src": "assets/img/covers/ranya-2026-12-04.jpg",
+    "source": "Apple Music artwork (iTunes lookup 6837623803)",
+    "ratio": "1:1",
+    "crop": "none (full square)"
+   },
+   "tracks": [
+    {
+     "no": 1,
+     "title": "Follow the Light",
+     "ms": 141234
+    },
+    {
+     "no": 2,
+     "title": "Peel It Off",
+     "ms": 85373
+    },
+    {
+     "no": 3,
+     "title": "Blame It On Me",
+     "ms": 183144
+    },
+    {
+     "no": 4,
+     "title": "Absinthe",
+     "ms": 179462
+    },
+    {
+     "no": 5,
+     "title": "Roll the Window Down",
+     "ms": 216780
+    },
+    {
+     "no": 6,
+     "title": "Close In",
+     "ms": 170399
+    },
+    {
+     "no": 7,
+     "title": "On Top",
+     "ms": 155686
+    },
+    {
+     "no": 8,
+     "title": "Late Checkout",
+     "ms": 171320
+    },
+    {
+     "no": 9,
+     "title": "One More Time",
+     "ms": 188515
+    },
+    {
+     "no": 10,
+     "title": "Never Mine",
+     "ms": 232385
+    }
+   ],
+   "version": "v1",
+   "review": "source: store API; 待 Jun 确认展示",
+   "checked": "2026-12-06 19:00 (UTC+7)"
+  },
+  {
+   "id": "chanya-2026-11-27",
+   "title": "กางเกงหลวมกับต้มยำ",
+   "format": "Single",
+   "track_count": 1,
+   "artist": "chanya",
+   "line": "ore-a",
+   "release_date": "2026-11-27",
+   "status": "released",
+   "upc": "700085475624",
+   "label": "℗ 2026 AeroAurum",
+   "genre": "Alternative",
+   "links": {
+    "apple_music": "https://music.apple.com/th/album/%E0%B8%81%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%87%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%A1%E0%B8%81-%E0%B8%9A%E0%B8%95-%E0%B8%A1%E0%B8%A2%E0%B8%B3-single/6834779036"
+   },
+   "cover": {
+    "src": "assets/img/covers/chanya-2026-11-27.jpg",
+    "source": "Apple Music artwork (iTunes lookup 6834779036)",
+    "ratio": "1:1",
+    "crop": "none (full square)"
+   },
+   "tracks": [
+    {
+     "no": 1,
+     "title": "กางเกงหลวมกับต้มยำ",
+     "ms": 175920
+    }
+   ],
+   "version": "v1",
+   "review": "source: store API; 待 Jun 确认展示",
+   "checked": "2026-12-06 19:00 (UTC+7)"
+  },
+  {
+   "id": "ellix-2026-11-27",
+   "title": "CLEAN CUT",
+   "format": "Album",
+   "track_count": 10,
+   "artist": "ellix",
+   "line": "ore-a",
+   "release_date": "2026-11-27",
+   "status": "released",
+   "upc": "700074709211",
+   "label": "℗ 2026 AeroAurum",
+   "genre": "Hip-Hop/Rap",
+   "links": {
+    "apple_music": "https://music.apple.com/th/album/clean-cut/6837677652"
+   },
+   "cover": {
+    "src": "assets/img/covers/ellix-2026-11-27.jpg",
+    "source": "Apple Music artwork (iTunes lookup 6837677652)",
+    "ratio": "1:1",
+    "crop": "none (full square)"
+   },
+   "tracks": [
+    {
+     "no": 1,
+     "title": "OVERLOAD",
+     "ms": 83000
+    },
+    {
+     "no": 2,
+     "title": "Don't Blink (feat. 미아)",
+     "ms": 98034
+    },
+    {
+     "no": 3,
+     "title": "GHOST GRID",
+     "ms": 134820
+    },
+    {
+     "no": 4,
+     "title": "SIGNAL LOST",
+     "ms": 91700
+    },
+    {
+     "no": 5,
+     "title": "HEADSHOT",
+     "ms": 106750
+    },
+    {
+     "no": 6,
+     "title": "03:17 (Intermission)",
+     "ms": 203949
+    },
+    {
+     "no": 7,
+     "title": "MY TEMPO",
+     "ms": 117949
+    },
+    {
+     "no": 8,
+     "title": "This Guy",
+     "ms": 140496
+    },
+    {
+     "no": 9,
+     "title": "ZERO REMORSE",
+     "ms": 126850
+    },
+    {
+     "no": 10,
+     "title": "CLEAN CUT",
+     "ms": 211960
+    }
+   ],
+   "version": "v1",
+   "review": "source: store API; 待 Jun 确认展示",
+   "checked": "2026-12-06 19:00 (UTC+7)"
+  },
+  {
+   "id": "chanya-2026-11-20",
+   "title": "I'M BACK",
+   "format": "Album",
+   "track_count": 10,
+   "artist": "chanya",
+   "line": "ore-a",
+   "release_date": "2026-11-20",
+   "status": "released",
+   "upc": "700087237091",
+   "label": "℗ 2026 AeroAurum",
+   "genre": "Pop",
+   "links": {
+    "apple_music": "https://music.apple.com/th/album/im-back/6834163483",
+    "spotify": "https://open.spotify.com/album/6ZHuveQUThPzuxbz9mFehv"
+   },
+   "cover": {
+    "src": "assets/img/covers/chanya-2026-11-20.jpg",
+    "source": "Apple Music artwork (iTunes lookup 6834163483)",
+    "ratio": "1:1",
+    "crop": "none (full square)"
+   },
+   "tracks": [
+    {
+     "no": 1,
+     "title": "One Earphone (Intro)",
+     "ms": 206880
+    },
+    {
+     "no": 2,
+     "title": "Sugar Detox (Addict Ver.)",
+     "ms": 224560
+    },
+    {
+     "no": 3,
+     "title": "Long Shadow (Even If It Grows)",
+     "ms": 259920
+    },
+    {
+     "no": 4,
+     "title": "Sweet Matcha",
+     "ms": 239200
+    },
+    {
+     "no": 5,
+     "title": "Vitamin C (Where U Looking)",
+     "ms": 73160
+    },
+    {
+     "no": 6,
+     "title": "The 'Yo' at the End",
+     "ms": 188000
+    },
+    {
+     "no": 7,
+     "title": "Terms of Dating",
+     "ms": 144800
+    },
+    {
+     "no": 8,
+     "title": "Tiny Excuse",
+     "ms": 179960
+    },
+    {
+     "no": 9,
+     "title": "Close the Phone & Sleep, Idiot",
+     "ms": 147960
+    },
+    {
+     "no": 10,
+     "title": "One Earphone (Reprise (Outro)",
+     "ms": 188000
+    }
+   ],
+   "version": "v1",
+   "review": "source: store API; 待 Jun 确认展示",
+   "checked": "2026-12-06 19:00 (UTC+7)"
+  },
+  {
+   "id": "gyurin-2026-11-16",
+   "title": "RIVER",
+   "format": "Album",
+   "track_count": 10,
+   "artist": "gyurin",
+   "line": "ore-a",
+   "release_date": "2026-11-16",
+   "status": "released",
+   "upc": "700111295165",
+   "label": "℗ 2026 AeroAurum",
+   "genre": "Pop",
+   "links": {
+    "apple_music": "https://music.apple.com/th/album/river/6832071524"
+   },
+   "cover": {
+    "src": "assets/img/covers/gyurin-2026-11-16.jpg",
+    "source": "Apple Music artwork (iTunes lookup 6832071524)",
+    "ratio": "1:1",
+    "crop": "none (full square)"
+   },
+   "tracks": [
+    {
+     "no": 1,
+     "title": "Half a Scarf",
+     "ms": 134080
+    },
+    {
+     "no": 2,
+     "title": "Wish Stones",
+     "ms": 192640
+    },
+    {
+     "no": 3,
+     "title": "Ears Burn",
+     "ms": 196800
+    },
+    {
+     "no": 4,
+     "title": "The Light Stays",
+     "ms": 207640
+    },
+    {
+     "no": 5,
+     "title": "River",
+     "ms": 199160
+    },
+    {
+     "no": 6,
+     "title": "Rain on the Window",
+     "ms": 164800
+    },
+    {
+     "no": 7,
+     "title": "Airport",
+     "ms": 176400
+    },
+    {
+     "no": 8,
+     "title": "I Won't Hang Up",
+     "ms": 199440
+    },
+    {
+     "no": 9,
+     "title": "Don't Talk, Come Here",
+     "ms": 141840
+    },
+    {
+     "no": 10,
+     "title": "Fine",
+     "ms": 192800
+    }
+   ],
+   "version": "v1",
+   "review": "source: store API; 待 Jun 确认展示",
+   "checked": "2026-12-06 19:00 (UTC+7)"
+  },
+  {
+   "id": "kaehimi-2026-11-13",
+   "title": "LEAVE IT BLANK",
+   "format": "Album",
+   "track_count": 11,
+   "artist": "kaehimi",
+   "line": "ore-a",
+   "release_date": "2026-11-13",
+   "status": "released",
+   "upc": "700111127718",
+   "label": "℗ 2026 AeroAurum",
+   "genre": "Hip-Hop/Rap",
+   "links": {
+    "apple_music": "https://music.apple.com/th/album/leave-it-blank/6832169322"
+   },
+   "cover": {
+    "src": "assets/img/covers/kaehimi-2026-11-13.jpg",
+    "source": "Apple Music artwork (iTunes lookup 6832169322)",
+    "ratio": "1:1",
+    "crop": "none (full square)"
+   },
+   "tracks": [
+    {
+     "no": 1,
+     "title": "Vacuum Zone",
+     "ms": 194600
+    },
+    {
+     "no": 2,
+     "title": "Specimen",
+     "ms": 169280
+    },
+    {
+     "no": 3,
+     "title": "Not Your Shadow",
+     "ms": 172000
+    },
+    {
+     "no": 4,
+     "title": "Cavity",
+     "ms": 203880
+    },
+    {
+     "no": 5,
+     "title": "Where To?",
+     "ms": 268320
+    },
+    {
+     "no": 6,
+     "title": "Talk, I'm Listening",
+     "ms": 241600
+    },
+    {
+     "no": 7,
+     "title": "Then, Love",
+     "ms": 240360
+    },
+    {
+     "no": 8,
+     "title": "3:00 AM",
+     "ms": 154280
+    },
+    {
+     "no": 9,
+     "title": "Don't Wake Me Up",
+     "ms": 206000
+    },
+    {
+     "no": 10,
+     "title": "Good One",
+     "ms": 258000
+    },
+    {
+     "no": 11,
+     "title": "Cavity (Feral Ver.)",
+     "ms": 171160
+    }
+   ],
+   "version": "v1",
+   "review": "source: store API; 待 Jun 确认展示",
+   "checked": "2026-12-06 19:00 (UTC+7)"
+  },
+  {
+   "id": "chanya-2026-10-31",
+   "title": "おばけのせい",
+   "format": "Single",
+   "track_count": 1,
+   "artist": "chanya",
+   "line": "ore-a",
+   "release_date": "2026-10-31",
+   "status": "released",
+   "upc": null,
+   "label": "℗ 2026 AeroAurum",
+   "genre": "J-Pop",
+   "links": {
+    "apple_music": "https://music.apple.com/th/album/%E3%81%8A%E3%81%B0%E3%81%91%E3%81%AE%E3%81%9B%E3%81%84-single/6828726921"
+   },
+   "cover": {
+    "src": "assets/img/covers/chanya-2026-10-31.jpg",
+    "source": "Apple Music artwork (iTunes lookup 6828726921)",
+    "ratio": "1:1",
+    "crop": "none (full square)"
+   },
+   "tracks": [
+    {
+     "no": 1,
+     "title": "おばけのせい",
+     "ms": 199560
+    }
+   ],
+   "version": "v1",
+   "review": "source: store API; 待 Jun 确认展示",
+   "checked": "2026-12-06 19:00 (UTC+7)"
+  },
+  {
+   "id": "gyurin-2026-10-31",
+   "title": "Chayeon",
+   "format": "Single",
+   "track_count": 1,
+   "artist": "gyurin",
+   "line": "ore-a",
+   "release_date": "2026-10-31",
+   "status": "released",
+   "upc": null,
+   "label": "℗ 2026 AeroAurum",
+   "genre": "Singer/Songwriter",
+   "links": {
+    "apple_music": "https://music.apple.com/th/album/chayeon-single/6828533070"
+   },
+   "cover": {
+    "src": "assets/img/covers/gyurin-2026-10-31.jpg",
+    "source": "Apple Music artwork (iTunes lookup 6828533070)",
+    "ratio": "1:1",
+    "crop": "none (full square)"
+   },
+   "tracks": [
+    {
+     "no": 1,
+     "title": "Chayeon",
+     "ms": 228000
+    }
+   ],
+   "version": "v1",
+   "review": "source: store API; 待 Jun 确认展示",
+   "checked": "2026-12-06 19:00 (UTC+7)"
+  },
+  {
+   "id": "chanya-2026-10-23",
+   "title": "ビタミンC",
+   "format": "Album",
+   "track_count": 10,
+   "artist": "chanya",
+   "line": "ore-a",
+   "release_date": "2026-10-23",
+   "status": "released",
+   "upc": null,
+   "label": "℗ 2026 AeroAurum",
+   "genre": "J-Pop",
+   "links": {
+    "apple_music": "https://music.apple.com/th/album/%E3%83%93%E3%82%BF%E3%83%9F%E3%83%B3c/6823739413"
+   },
+   "cover": {
+    "src": "assets/img/covers/chanya-2026-10-23.jpg",
+    "source": "Apple Music artwork (iTunes lookup 6823739413)",
+    "ratio": "1:1",
+    "crop": "none (full square)"
+   },
+   "tracks": [
+    {
+     "no": 1,
+     "title": "ビタミンC",
+     "ms": 83880
+    },
+    {
+     "no": 2,
+     "title": "デモ経費から引く",
+     "ms": 77560
+    },
+    {
+     "no": 3,
+     "title": "粉だらけ",
+     "ms": 93200
+    },
+    {
+     "no": 4,
+     "title": "黒豚、まだ熱い",
+     "ms": 106400
+    },
+    {
+     "no": 5,
+     "title": "抹茶の甘さで、最後は私を甘やかして",
+     "ms": 230000
+    },
+    {
+     "no": 6,
+     "title": "雨うるさい。こっち来て",
+     "ms": 123600
+    },
+    {
+     "no": 7,
+     "title": "押して",
+     "ms": 76960
+    },
+    {
+     "no": 8,
+     "title": "ここにいる",
+     "ms": 128400
+    },
+    {
+     "no": 9,
+     "title": "仮定しないで",
+     "ms": 69960
+    },
+    {
+     "no": 10,
+     "title": "誰連れてきたん",
+     "ms": 142400
+    }
+   ],
+   "version": "v1",
+   "review": "source: store API; 待 Jun 确认展示",
+   "checked": "2026-12-06 19:00 (UTC+7)"
+  },
+  {
+   "id": "chanya-2026-10-07",
+   "title": "SMART",
+   "format": "Album",
+   "track_count": 10,
+   "artist": "chanya",
+   "line": "ore-a",
+   "release_date": "2026-10-07",
+   "status": "released",
+   "upc": null,
+   "label": "℗ 2026 AeroAurum",
+   "genre": "J-Pop",
+   "links": {
+    "apple_music": "https://music.apple.com/th/album/smart/6819587859"
+   },
+   "cover": {
+    "src": "assets/img/covers/chanya-2026-10-07.jpg",
+    "source": "Apple Music artwork (iTunes lookup 6819587859)",
+    "ratio": "1:1",
+    "crop": "none (full square)"
+   },
+   "tracks": [
+    {
+     "no": 1,
+     "title": "ZERO ♡ キュンキュン・カウントダウン",
+     "ms": 57880
+    },
+    {
+     "no": 2,
+     "title": "余ったコーラと、キミのぬくもり",
+     "ms": 87480
+    },
+    {
+     "no": 3,
+     "title": "潮見表マジック ☆ 連れてって!",
+     "ms": 66040
+    },
+    {
+     "no": 4,
+     "title": "サクサク・クライシス(カリッと愛して!)",
+     "ms": 60960
+    },
+    {
+     "no": 5,
+     "title": "ガリガリ・サマー!かき氷パニック",
+     "ms": 86000
+    },
+    {
+     "no": 6,
+     "title": "Overheat Love(お肉パッドは有料です♡)",
+     "ms": 82760
+    },
+    {
+     "no": 7,
+     "title": "まっくらにして?(キスより先のお約束)",
+     "ms": 111200
+    },
+    {
+     "no": 8,
+     "title": "エンディングの「ヨ」は、魔法のコトバ",
+     "ms": 64760
+    },
+    {
+     "no": 9,
+     "title": "ゼロ・リセット ～夜风の中で～",
+     "ms": 112600
+    },
+    {
+     "no": 10,
+     "title": "閉じて、寝て……バカ♡",
+     "ms": 86800
+    }
+   ],
+   "version": "v1",
+   "review": "source: store API; 待 Jun 确认展示",
+   "checked": "2026-12-06 19:00 (UTC+7)"
+  },
+  {
+   "id": "chanya-2026-10-01",
+   "title": "馬鹿じゃないわけじゃない",
+   "format": "Album",
+   "track_count": 10,
+   "artist": "chanya",
+   "line": "ore-a",
+   "release_date": "2026-10-01",
+   "status": "released",
+   "upc": null,
+   "label": "℗ 2026 AeroAurum",
+   "genre": "J-Pop",
+   "links": {
+    "apple_music": "https://music.apple.com/th/album/%E9%A6%AC%E9%B9%BF%E3%81%98%E3%82%83%E3%81%AA%E3%81%84%E3%82%8F%E3%81%91%E3%81%98%E3%82%83%E3%81%AA%E3%81%84/6817105005"
+   },
+   "cover": {
+    "src": "assets/img/covers/chanya-2026-10-01.jpg",
+    "source": "Apple Music artwork (iTunes lookup 6817105005)",
+    "ratio": "1:1",
+    "crop": "none (full square)"
+   },
+   "tracks": [
+    {
+     "no": 1,
+     "title": "ゼロ",
+     "ms": 128400
+    },
+    {
+     "no": 2,
+     "title": "余(あま)ったコーラ",
+     "ms": 109960
+    },
+    {
+     "no": 3,
+     "title": "潮見表、見た?",
+     "ms": 139560
+    },
+    {
+     "no": 4,
+     "title": "皮がカリッとしないなら食べない",
+     "ms": 144800
+    },
+    {
+     "no": 5,
+     "title": "小さい家電、かき氷まだ?",
+     "ms": 224360
+    },
+    {
+     "no": 6,
+     "title": "CPU 焼ける夜は、肉パッドで消食して",
+     "ms": 155960
+    },
+    {
+     "no": 7,
+     "title": "キスより先に灯",
+     "ms": 124360
+    },
+    {
+     "no": 8,
+     "title": "尾奏の「ヨ」",
+     "ms": 228000
+    },
+    {
+     "no": 9,
+     "title": "ゼロ(夜)",
+     "ms": 130800
+    },
+    {
+     "no": 10,
+     "title": "閉じて。寝て。",
+     "ms": 107520
+    }
+   ],
+   "version": "v1",
+   "review": "source: store API; 待 Jun 确认展示",
+   "checked": "2026-12-06 19:00 (UTC+7)"
+  },
+  {
+   "id": "chanya-2026-09-21",
+   "title": "わたし、甘くない",
+   "format": "Album",
+   "track_count": 7,
+   "artist": "chanya",
+   "line": "ore-a",
+   "release_date": "2026-09-21",
+   "status": "released",
+   "upc": null,
+   "label": "℗ 2026 AeroAurum",
+   "genre": "J-Pop",
+   "links": {
+    "apple_music": "https://music.apple.com/th/album/%E3%82%8F%E3%81%9F%E3%81%97-%E7%94%98%E3%81%8F%E3%81%AA%E3%81%84/6814172108"
+   },
+   "cover": {
+    "src": "assets/img/covers/chanya-2026-09-21.jpg",
+    "source": "Apple Music artwork (iTunes lookup 6814172108)",
+    "ratio": "1:1",
+    "crop": "none (full square)"
+   },
+   "tracks": [
+    {
+     "no": 1,
+     "title": "SUGAR DETOX",
+     "ms": 104720
+    },
+    {
+     "no": 2,
+     "title": "バカね",
+     "ms": 128360
+    },
+    {
+     "no": 3,
+     "title": "いいわけ",
+     "ms": 170000
+    },
+    {
+     "no": 4,
+     "title": "きゅん・スパーク!",
+     "ms": 233000
+    },
+    {
+     "no": 5,
+     "title": "影",
+     "ms": 212400
+    },
+    {
+     "no": 6,
+     "title": "まだ言わないで",
+     "ms": 180760
+    },
+    {
+     "no": 7,
+     "title": "大口ブスター",
+     "ms": 225560
+    }
+   ],
+   "version": "v1",
+   "review": "source: store API; 待 Jun 确认展示",
+   "checked": "2026-12-06 19:00 (UTC+7)"
+  },
+  {
+   "id": "gyurin-2026-09-14",
+   "title": "깃",
+   "format": "Album",
+   "track_count": 7,
+   "artist": "gyurin",
+   "line": "ore-a",
+   "release_date": "2026-09-14",
+   "status": "released",
+   "upc": null,
+   "label": "℗ 2026 AeroAurum",
+   "genre": "Pop",
+   "links": {
+    "apple_music": "https://music.apple.com/th/album/%EA%B9%83/6811602324"
+   },
+   "cover": {
+    "src": "assets/img/covers/gyurin-2026-09-14.jpg",
+    "source": "Apple Music artwork (iTunes lookup 6811602324)",
+    "ratio": "1:1",
+    "crop": "none (full square)"
+   },
+   "tracks": [
+    {
+     "no": 1,
+     "title": "Wind, Flowers, and Her",
+     "ms": 171920
+    },
+    {
+     "no": 2,
+     "title": "Swans",
+     "ms": 208400
+    },
+    {
+     "no": 3,
+     "title": "When the Wind Stopped",
+     "ms": 177200
+    },
+    {
+     "no": 4,
+     "title": "A Night Without Sound",
+     "ms": 169480
+    },
+    {
+     "no": 5,
+     "title": "White Bird",
+     "ms": 202800
+    },
+    {
+     "no": 6,
+     "title": "In the Pocket",
+     "ms": 225680
+    },
+    {
+     "no": 7,
+     "title": "City, Again",
+     "ms": 174400
+    }
+   ],
+   "version": "v1",
+   "review": "source: store API; 待 Jun 确认展示",
+   "checked": "2026-12-06 19:00 (UTC+7)"
+  },
+  {
+   "id": "chanya-2026-09-11",
+   "title": "172",
+   "format": "Single",
+   "track_count": 1,
+   "artist": "chanya",
+   "line": "ore-a",
+   "release_date": "2026-09-11",
+   "status": "released",
+   "upc": null,
+   "label": "℗ 2026 AeroAurum",
+   "genre": "J-Pop",
+   "links": {
+    "apple_music": "https://music.apple.com/th/album/172-single/6810095890"
+   },
+   "cover": {
+    "src": "assets/img/covers/chanya-2026-09-11.jpg",
+    "source": "Apple Music artwork (iTunes lookup 6810095890)",
+    "ratio": "1:1",
+    "crop": "none (full square)"
+   },
+   "tracks": [
+    {
+     "no": 1,
+     "title": "172",
+     "ms": 79560
+    }
+   ],
+   "version": "v1",
+   "review": "source: store API; 待 Jun 确认展示",
+   "checked": "2026-12-06 19:00 (UTC+7)"
+  },
+  {
+   "id": "kaehimi-2026-09-07",
+   "title": "Erosion (侵蝕)",
+   "format": "Single",
+   "track_count": 1,
+   "artist": "kaehimi",
+   "line": "ore-a",
+   "release_date": "2026-09-07",
+   "status": "released",
+   "upc": null,
+   "label": "℗ 2026 AeroAurum",
+   "genre": "Electronica",
+   "links": {
+    "apple_music": "https://music.apple.com/th/album/erosion-%E4%BE%B5%E8%9D%95-single/6808869887"
+   },
+   "cover": {
+    "src": "assets/img/covers/kaehimi-2026-09-07.jpg",
+    "source": "Apple Music artwork (iTunes lookup 6808869887)",
+    "ratio": "1:1",
+    "crop": "none (full square)"
+   },
+   "tracks": [
+    {
+     "no": 1,
+     "title": "Erosion (侵蝕)",
+     "ms": 166800
+    }
+   ],
+   "version": "v1",
+   "review": "source: store API; 待 Jun 确认展示",
+   "checked": "2026-12-06 19:00 (UTC+7)"
+  }
+ ]
+}

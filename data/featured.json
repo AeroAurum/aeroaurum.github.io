@@ -1,0 +1,71 @@
+{
+ "generated": "2026-12-06 19:14 (UTC+7)",
+ "timezone": "Asia/Bangkok (UTC+7)",
+ "rules": [
+  "Director sets each slot with start and end (inclusive, UTC+7).",
+  "Active slot = enabled, start <= today <= end; if several, highest priority wins.",
+  "No active slot -> fallback (label hero), never auto-pick newest.",
+  "Preview any date with ?date=YYYY-MM-DD."
+ ],
+ "slots": [
+  {
+   "id": "2026-12-chanya-long-shadow",
+   "enabled": true,
+   "priority": 10,
+   "start": "2026-12-06",
+   "end": "2026-12-20",
+   "window_status": "待确认 — window proposed by director",
+   "artist": "chanya",
+   "line": "ore-a",
+   "title": {
+    "ko": "자라고 싶지 않은 그림자",
+    "en": "The Shadow That Never Wants to Grow Up"
+   },
+   "subtitle": {
+    "en": "from the album I'M BACK"
+   },
+   "video": "tA9WBSmF44U",
+   "release": "chanya-2026-11-20",
+   "released": "2026-12-06",
+   "visual": {
+    "src": "assets/img/frames/hero_longshadow_coverA_clean.jpg",
+    "source": "Official YouTube thumbnail (cover A) of tA9WBSmF44U, from the MV delivery package — right-hand crop (x>=520/1024) so no baked-in title lettering shows; no other edit",
+    "focal": "55% 30%",
+    "focal_mobile": "55% 25%",
+    "verified": true
+   }
+  },
+  {
+   "id": "2026-12-mia-ephemeral-breath",
+   "enabled": false,
+   "priority": 20,
+   "start": "2026-12-11",
+   "end": "2026-12-25",
+   "window_status": "Draft example (disabled) — Jun to decide",
+   "artist": "mia",
+   "line": "ore-a",
+   "title": {
+    "en": "Ephemeral Breath"
+   },
+   "subtitle": {
+    "en": "Album"
+   },
+   "video": null,
+   "release": "mia-2026-12-11",
+   "visual": {
+    "src": "assets/img/frames/mia_N-BnjrcnUds.jpg",
+    "source": "Frame of MIA 'One Breath' MV (N-BnjrcnUds) — placeholder until album artwork exists",
+    "focal": "55% 30%",
+    "focal_mobile": "55% 30%",
+    "verified": false
+   }
+  }
+ ],
+ "fallback": {
+  "type": "label",
+  "title": {
+   "en": "Music. Rooms. The people who stay."
+  },
+  "note": "Shown when no slot is active."
+ }
+}
