@@ -1,0 +1,927 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://aeroaurum.github.io/kr/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/artists.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artists.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artists.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artists.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artists.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/artists.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artists.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artists.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artists.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artists.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/artists.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artists.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artists.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artists.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artists.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/artist-mia.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-mia.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-mia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-mia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-mia.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/artist-mia.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-mia.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-mia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-mia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-mia.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/artist-mia.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-mia.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-mia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-mia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-mia.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/discography.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/discography.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/discography.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/discography.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/discography.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/discography.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/discography.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/discography.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/discography.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/discography.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/discography.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/discography.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/discography.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/discography.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/discography.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/videos.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/videos.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/videos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/videos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/videos.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/videos.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/videos.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/videos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/videos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/videos.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/videos.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/videos.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/videos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/videos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/videos.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/news.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/news.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/news.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/news.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/news.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/news.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/news.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/news.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/news.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/news.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/news.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/news.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/news.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/news.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/news.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/about.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/about.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/about.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/contact.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/contact.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/contact.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/world-orea.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/world-orea.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/world-orea.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/world-orea.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/world-orea.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/world-orea.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/world-orea.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/world-orea.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/world-orea.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/world-orea.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/world-orea.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/world-orea.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/world-orea.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/world-orea.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/world-orea.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/world-nexa.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/world-nexa.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/world-nexa.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/world-nexa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/world-nexa.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/world-nexa.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/world-nexa.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/world-nexa.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/world-nexa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/world-nexa.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/world-nexa.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/world-nexa.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/world-nexa.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/world-nexa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/world-nexa.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/world-clav.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/world-clav.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/world-clav.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/world-clav.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/world-clav.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/world-clav.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/world-clav.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/world-clav.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/world-clav.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/world-clav.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/world-clav.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/world-clav.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/world-clav.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/world-clav.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/world-clav.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/artist-chanya.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-chanya.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-chanya.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-chanya.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-chanya.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/artist-chanya.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-chanya.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-chanya.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-chanya.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-chanya.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/artist-chanya.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-chanya.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-chanya.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-chanya.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-chanya.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/artist-gyurin.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-gyurin.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-gyurin.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-gyurin.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-gyurin.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/artist-gyurin.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-gyurin.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-gyurin.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-gyurin.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-gyurin.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/artist-gyurin.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-gyurin.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-gyurin.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-gyurin.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-gyurin.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/artist-kaehimi.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-kaehimi.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-kaehimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-kaehimi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-kaehimi.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/artist-kaehimi.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-kaehimi.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-kaehimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-kaehimi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-kaehimi.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/artist-kaehimi.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-kaehimi.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-kaehimi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-kaehimi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-kaehimi.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/artist-ranya.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-ranya.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-ranya.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-ranya.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-ranya.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/artist-ranya.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-ranya.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-ranya.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-ranya.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-ranya.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/artist-ranya.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-ranya.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-ranya.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-ranya.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-ranya.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/artist-ellix.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-ellix.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-ellix.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-ellix.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-ellix.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/artist-ellix.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-ellix.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-ellix.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-ellix.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-ellix.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/artist-ellix.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-ellix.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-ellix.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-ellix.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-ellix.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/artist-zean.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-zean.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-zean.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-zean.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-zean.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/artist-zean.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-zean.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-zean.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-zean.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-zean.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/artist-zean.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-zean.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-zean.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-zean.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-zean.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/artist-roxy.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-roxy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-roxy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-roxy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-roxy.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/artist-roxy.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-roxy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-roxy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-roxy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-roxy.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/artist-roxy.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-roxy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-roxy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-roxy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-roxy.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/artist-ruke.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-ruke.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-ruke.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-ruke.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-ruke.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/artist-ruke.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-ruke.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-ruke.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-ruke.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-ruke.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/artist-ruke.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-ruke.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-ruke.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-ruke.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-ruke.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/artist-sumine.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-sumine.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-sumine.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-sumine.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-sumine.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/artist-sumine.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-sumine.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-sumine.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-sumine.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-sumine.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/artist-sumine.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-sumine.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-sumine.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-sumine.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-sumine.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/artist-kotoha.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-kotoha.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-kotoha.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-kotoha.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-kotoha.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/artist-kotoha.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-kotoha.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-kotoha.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-kotoha.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-kotoha.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/artist-kotoha.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-kotoha.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-kotoha.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-kotoha.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-kotoha.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/artist-chika.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-chika.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-chika.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-chika.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-chika.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/artist-chika.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-chika.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-chika.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-chika.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-chika.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/artist-chika.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/artist-chika.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/artist-chika.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/artist-chika.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/artist-chika.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/release-chika-2026-12-25.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-chika-2026-12-25.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-chika-2026-12-25.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-chika-2026-12-25.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-chika-2026-12-25.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/release-chika-2026-12-25.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-chika-2026-12-25.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-chika-2026-12-25.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-chika-2026-12-25.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-chika-2026-12-25.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/release-chika-2026-12-25.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-chika-2026-12-25.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-chika-2026-12-25.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-chika-2026-12-25.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-chika-2026-12-25.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/release-sumine-2026-12-18.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-sumine-2026-12-18.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-sumine-2026-12-18.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-sumine-2026-12-18.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-sumine-2026-12-18.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/release-sumine-2026-12-18.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-sumine-2026-12-18.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-sumine-2026-12-18.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-sumine-2026-12-18.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-sumine-2026-12-18.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/release-sumine-2026-12-18.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-sumine-2026-12-18.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-sumine-2026-12-18.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-sumine-2026-12-18.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-sumine-2026-12-18.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/release-mia-2026-12-11.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-mia-2026-12-11.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-mia-2026-12-11.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-mia-2026-12-11.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-mia-2026-12-11.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/release-mia-2026-12-11.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-mia-2026-12-11.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-mia-2026-12-11.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-mia-2026-12-11.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-mia-2026-12-11.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/release-mia-2026-12-11.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-mia-2026-12-11.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-mia-2026-12-11.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-mia-2026-12-11.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-mia-2026-12-11.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/release-ranya-2026-12-04.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-ranya-2026-12-04.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-ranya-2026-12-04.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-ranya-2026-12-04.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-ranya-2026-12-04.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/release-ranya-2026-12-04.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-ranya-2026-12-04.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-ranya-2026-12-04.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-ranya-2026-12-04.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-ranya-2026-12-04.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/release-ranya-2026-12-04.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-ranya-2026-12-04.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-ranya-2026-12-04.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-ranya-2026-12-04.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-ranya-2026-12-04.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/release-mia-2026-11-29.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-mia-2026-11-29.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-mia-2026-11-29.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-mia-2026-11-29.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-mia-2026-11-29.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/release-mia-2026-11-29.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-mia-2026-11-29.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-mia-2026-11-29.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-mia-2026-11-29.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-mia-2026-11-29.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/release-mia-2026-11-29.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-mia-2026-11-29.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-mia-2026-11-29.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-mia-2026-11-29.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-mia-2026-11-29.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/release-ellix-2026-11-27.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-ellix-2026-11-27.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-ellix-2026-11-27.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-ellix-2026-11-27.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-ellix-2026-11-27.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/release-ellix-2026-11-27.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-ellix-2026-11-27.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-ellix-2026-11-27.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-ellix-2026-11-27.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-ellix-2026-11-27.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/release-ellix-2026-11-27.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-ellix-2026-11-27.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-ellix-2026-11-27.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-ellix-2026-11-27.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-ellix-2026-11-27.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/release-chanya-2026-11-27.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-chanya-2026-11-27.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-chanya-2026-11-27.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-chanya-2026-11-27.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-chanya-2026-11-27.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/release-chanya-2026-11-27.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-chanya-2026-11-27.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-chanya-2026-11-27.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-chanya-2026-11-27.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-chanya-2026-11-27.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/release-chanya-2026-11-27.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-chanya-2026-11-27.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-chanya-2026-11-27.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-chanya-2026-11-27.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-chanya-2026-11-27.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/release-chanya-2026-11-20.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-chanya-2026-11-20.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-chanya-2026-11-20.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-chanya-2026-11-20.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-chanya-2026-11-20.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/release-chanya-2026-11-20.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-chanya-2026-11-20.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-chanya-2026-11-20.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-chanya-2026-11-20.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-chanya-2026-11-20.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/release-chanya-2026-11-20.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-chanya-2026-11-20.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-chanya-2026-11-20.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-chanya-2026-11-20.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-chanya-2026-11-20.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/release-gyurin-2026-11-16.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-gyurin-2026-11-16.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-gyurin-2026-11-16.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-gyurin-2026-11-16.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-gyurin-2026-11-16.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/release-gyurin-2026-11-16.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-gyurin-2026-11-16.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-gyurin-2026-11-16.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-gyurin-2026-11-16.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-gyurin-2026-11-16.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/release-gyurin-2026-11-16.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-gyurin-2026-11-16.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-gyurin-2026-11-16.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-gyurin-2026-11-16.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-gyurin-2026-11-16.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/release-kaehimi-2026-11-13.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-kaehimi-2026-11-13.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-kaehimi-2026-11-13.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-kaehimi-2026-11-13.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-kaehimi-2026-11-13.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/release-kaehimi-2026-11-13.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-kaehimi-2026-11-13.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-kaehimi-2026-11-13.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-kaehimi-2026-11-13.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-kaehimi-2026-11-13.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/release-kaehimi-2026-11-13.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-kaehimi-2026-11-13.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-kaehimi-2026-11-13.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-kaehimi-2026-11-13.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-kaehimi-2026-11-13.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/release-gyurin-2026-10-31.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-gyurin-2026-10-31.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-gyurin-2026-10-31.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-gyurin-2026-10-31.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-gyurin-2026-10-31.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/release-gyurin-2026-10-31.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-gyurin-2026-10-31.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-gyurin-2026-10-31.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-gyurin-2026-10-31.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-gyurin-2026-10-31.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/release-gyurin-2026-10-31.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-gyurin-2026-10-31.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-gyurin-2026-10-31.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-gyurin-2026-10-31.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-gyurin-2026-10-31.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/release-chanya-2026-10-31.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-chanya-2026-10-31.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-chanya-2026-10-31.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-chanya-2026-10-31.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-chanya-2026-10-31.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/release-chanya-2026-10-31.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-chanya-2026-10-31.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-chanya-2026-10-31.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-chanya-2026-10-31.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-chanya-2026-10-31.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/release-chanya-2026-10-31.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-chanya-2026-10-31.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-chanya-2026-10-31.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-chanya-2026-10-31.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-chanya-2026-10-31.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/release-chanya-2026-10-23.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-chanya-2026-10-23.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-chanya-2026-10-23.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-chanya-2026-10-23.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-chanya-2026-10-23.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/release-chanya-2026-10-23.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-chanya-2026-10-23.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-chanya-2026-10-23.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-chanya-2026-10-23.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-chanya-2026-10-23.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/release-chanya-2026-10-23.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-chanya-2026-10-23.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-chanya-2026-10-23.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-chanya-2026-10-23.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-chanya-2026-10-23.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/release-mia-2026-10-11.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-mia-2026-10-11.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-mia-2026-10-11.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-mia-2026-10-11.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-mia-2026-10-11.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/release-mia-2026-10-11.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-mia-2026-10-11.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-mia-2026-10-11.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-mia-2026-10-11.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-mia-2026-10-11.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/release-mia-2026-10-11.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-mia-2026-10-11.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-mia-2026-10-11.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-mia-2026-10-11.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-mia-2026-10-11.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/release-chanya-2026-10-07.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-chanya-2026-10-07.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-chanya-2026-10-07.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-chanya-2026-10-07.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-chanya-2026-10-07.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/release-chanya-2026-10-07.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-chanya-2026-10-07.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-chanya-2026-10-07.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-chanya-2026-10-07.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-chanya-2026-10-07.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/release-chanya-2026-10-07.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-chanya-2026-10-07.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-chanya-2026-10-07.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-chanya-2026-10-07.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-chanya-2026-10-07.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/release-chanya-2026-10-01.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-chanya-2026-10-01.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-chanya-2026-10-01.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-chanya-2026-10-01.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-chanya-2026-10-01.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/release-chanya-2026-10-01.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-chanya-2026-10-01.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-chanya-2026-10-01.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-chanya-2026-10-01.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-chanya-2026-10-01.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/release-chanya-2026-10-01.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-chanya-2026-10-01.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-chanya-2026-10-01.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-chanya-2026-10-01.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-chanya-2026-10-01.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/release-mia-2026-09-27.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-mia-2026-09-27.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-mia-2026-09-27.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-mia-2026-09-27.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-mia-2026-09-27.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/release-mia-2026-09-27.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-mia-2026-09-27.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-mia-2026-09-27.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-mia-2026-09-27.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-mia-2026-09-27.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/release-mia-2026-09-27.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-mia-2026-09-27.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-mia-2026-09-27.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-mia-2026-09-27.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-mia-2026-09-27.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/release-chanya-2026-09-21.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-chanya-2026-09-21.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-chanya-2026-09-21.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-chanya-2026-09-21.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-chanya-2026-09-21.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/release-chanya-2026-09-21.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-chanya-2026-09-21.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-chanya-2026-09-21.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-chanya-2026-09-21.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-chanya-2026-09-21.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/release-chanya-2026-09-21.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-chanya-2026-09-21.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-chanya-2026-09-21.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-chanya-2026-09-21.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-chanya-2026-09-21.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/release-gyurin-2026-09-14.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-gyurin-2026-09-14.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-gyurin-2026-09-14.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-gyurin-2026-09-14.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-gyurin-2026-09-14.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/release-gyurin-2026-09-14.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-gyurin-2026-09-14.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-gyurin-2026-09-14.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-gyurin-2026-09-14.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-gyurin-2026-09-14.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/release-gyurin-2026-09-14.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-gyurin-2026-09-14.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-gyurin-2026-09-14.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-gyurin-2026-09-14.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-gyurin-2026-09-14.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/release-chanya-2026-09-11.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-chanya-2026-09-11.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-chanya-2026-09-11.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-chanya-2026-09-11.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-chanya-2026-09-11.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/release-chanya-2026-09-11.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-chanya-2026-09-11.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-chanya-2026-09-11.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-chanya-2026-09-11.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-chanya-2026-09-11.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/release-chanya-2026-09-11.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-chanya-2026-09-11.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-chanya-2026-09-11.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-chanya-2026-09-11.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-chanya-2026-09-11.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/release-kaehimi-2026-09-07.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-kaehimi-2026-09-07.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-kaehimi-2026-09-07.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-kaehimi-2026-09-07.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-kaehimi-2026-09-07.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/release-kaehimi-2026-09-07.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-kaehimi-2026-09-07.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-kaehimi-2026-09-07.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-kaehimi-2026-09-07.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-kaehimi-2026-09-07.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/release-kaehimi-2026-09-07.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-kaehimi-2026-09-07.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-kaehimi-2026-09-07.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-kaehimi-2026-09-07.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-kaehimi-2026-09-07.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/kr/release-mia-2026-09-03.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-mia-2026-09-03.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-mia-2026-09-03.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-mia-2026-09-03.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-mia-2026-09-03.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/jp/release-mia-2026-09-03.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-mia-2026-09-03.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-mia-2026-09-03.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-mia-2026-09-03.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-mia-2026-09-03.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.github.io/en/release-mia-2026-09-03.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.github.io/kr/release-mia-2026-09-03.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.github.io/jp/release-mia-2026-09-03.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.github.io/en/release-mia-2026-09-03.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.github.io/kr/release-mia-2026-09-03.html"/>
+  </url>
+</urlset>
