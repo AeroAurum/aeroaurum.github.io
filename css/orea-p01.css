@@ -1,0 +1,51 @@
+/* Loaded only by world-orea.html, after the shared DC05 styles. */
+.w-hero.w-orea{min-height:clamp(260px,21vw,410px);background:#251f20}
+.w-orea .grid{padding-block:46px clamp(26px,2.65vw,54px)}
+.w-orea .vis img{object-position:50% 16%}
+.w-orea .vis:after{background:linear-gradient(0deg,#0e0d10ab,transparent 70%),linear-gradient(90deg,#09090b8c,transparent 54%)}
+.w-orea .kicker{letter-spacing:.18em;display:flex;align-items:center;gap:9px;color:white;font-size:12px}
+.w-orea .kicker img{filter:brightness(0) invert(1);width:18px;height:18px}
+.w-orea h1{font-size:clamp(76px,7.35vw,156px);letter-spacing:-.064em;margin-top:12px}
+.w-orea .mani{font:400 clamp(18px,1.7vw,34px)/1.2 var(--ser);letter-spacing:-.015em;margin-top:13px}
+.oa-ensemble{max-width:1760px;margin:auto;padding-bottom:clamp(56px,6.5vw,110px)}
+.oa-nav{position:sticky;top:var(--head);z-index:3;display:flex;align-items:center;justify-content:space-between;gap:6px;padding-block:clamp(15px,1.8vw,36px);background:var(--paper)}
+.oa-nav h2.sec-title{font-size:clamp(26px,2.7vw,48px)}
+.oa-nav nav{display:flex;gap:clamp(16px,2.5vw,48px)}
+.oa-nav a{min-height:44px;display:inline-flex;align-items:center;gap:.55em;font-size:clamp(14px,1.05vw,20px);font-weight:700;letter-spacing:-.015em}
+.oa-nav a:after{content:'';display:inline-block;width:.4em;height:.4em;border:solid var(--blue);border-width:0 1.5px 1.5px 0;transform:translateY(-.12em) rotate(45deg)}
+.oa-nav a:hover,.oa-nav a:focus-visible{color:var(--blue)}
+.oa-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:var(--gut);scroll-margin-top:clamp(62px,6.2vw,117px)}
+.oa-row+.oa-row{margin-top:clamp(32px,3.5vw,70px)}
+.oa-row a.acard{scroll-margin-top:clamp(65px,6.5vw,126px)}
+.oa-row .ph{aspect-ratio:4/5;background:#dededf}
+.oa-row .ph img{object-position:50% 35%}
+.oa-row .nm{display:flex;align-items:center;justify-content:space-between;font-size:clamp(21px,1.95vw,38px);letter-spacing:-.04em;margin-top:16px}
+.oa-row .nm svg{width:.72em;height:.72em;transition:transform .3s;color:var(--blue)}
+.oa-row a:is(:hover,:focus-visible) svg{transform:translateX(3px)}
+.oa-row .ln{font-size:11px;letter-spacing:.12em;margin-top:5px}
+@media(max-width:740px){
+ .w-hero.w-orea{min-height:248px}
+ .w-orea .grid{padding-block:42px 24px}
+ .w-orea .vis img{object-position:50% 22%}
+ .w-orea h1{font-size:clamp(60px,16vw,80px)}
+ .w-orea .mani{font-size:clamp(16px,4.6vw,21px);line-height:1.35;text-wrap:balance}
+ .oa-nav{padding-block:12px}
+ .oa-nav h2.sec-title{font-size:clamp(20px,6.3vw,26px)}
+ .oa-nav nav{gap:clamp(12px,3.6vw,24px)}
+ .oa-nav a{font-size:13px;gap:.4em}
+ .oa-row .nm{font-size:clamp(18px,2.8vw,22px);margin-top:12px}
+ .oa-row .ln{margin-top:2px}
+ .oa-row,.oa-row a.acard{scroll-margin-top:48px}
+}
+@media(max-width:600px){
+ .oa-row{grid-template-columns:1fr;row-gap:30px}
+ .oa-row .nm{font-size:25px}
+ .oa-row .ln{font-size:11px}
+ .oa-row+.oa-row{margin-top:30px}
+}
+@media(max-width:375px){
+ .oa-nav a:after{display:none}
+ .oa-nav a{min-width:37px;justify-content:center}
+ .oa-nav nav{gap:9px}
+}
+@media(max-height:500px){.oa-nav{position:static}.oa-row,.oa-row a.acard{scroll-margin-top:0}}
