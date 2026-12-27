@@ -1,0 +1,5 @@
+/* V2.2 ORE-A topic entries on world-orea.html only. Type scale, spacing and focus follow .oa-nav a. */
+.v22-topic-entry{display:flex;justify-content:flex-end;margin-top:clamp(14px,1.6vw,28px)}
+.v22-topic-entry a{min-height:44px;display:inline-flex;align-items:center;gap:.55em;font-size:clamp(14px,1.05vw,20px);font-weight:700;letter-spacing:-.015em}
+.v22-topic-entry a:hover,.v22-topic-entry a:focus-visible{color:var(--blue)}
+@media(max-width:740px){.v22-topic-entry{margin-top:12px}.v22-topic-entry a{font-size:13px;gap:.4em}}

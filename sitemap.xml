@@ -924,4 +924,46 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.com/en/release-mia-2026-09-03.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.com/kr/release-mia-2026-09-03.html"/>
   </url>
+  <url>
+    <loc>https://aeroaurum.com/kr/orea-rap.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.com/kr/orea-rap.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.com/jp/orea-rap.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.com/en/orea-rap.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.com/kr/orea-rap.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.com/jp/orea-rap.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.com/kr/orea-rap.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.com/jp/orea-rap.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.com/en/orea-rap.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.com/kr/orea-rap.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.com/en/orea-rap.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.com/kr/orea-rap.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.com/jp/orea-rap.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.com/en/orea-rap.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.com/kr/orea-rap.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.com/kr/orea-dance.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.com/kr/orea-dance.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.com/jp/orea-dance.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.com/en/orea-dance.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.com/kr/orea-dance.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.com/jp/orea-dance.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.com/kr/orea-dance.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.com/jp/orea-dance.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.com/en/orea-dance.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.com/kr/orea-dance.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.com/en/orea-dance.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.com/kr/orea-dance.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.com/jp/orea-dance.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.com/en/orea-dance.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.com/kr/orea-dance.html"/>
+  </url>
 </urlset>

@@ -1,0 +1,43 @@
+AeroAurum - ORE-A topic pages: self-hosted font copyright and license record
+
+The font files listed below are self-hosted on this website for the ORE-A topic pages.
+Each font is licensed under the SIL Open Font License, Version 1.1 (OFL-1.1).
+The full license text for each font is included in this directory.
+
+Font file                                                        Font family                 License file
+---------------------------------------------------------------  --------------------------  ---------------------------
+/assets/orea-v22/rap/0.woff2                                     Imbue Thin                  OFL_imbue.txt
+/assets/orea-v22/rap/3.woff2                                     Noto Sans KR Thin           OFL_notosanskr.txt
+/assets/orea-v22/rap/4.woff2                                     Noto Sans JP Thin           OFL_notosansjp.txt
+/assets/orea-v22/rap/5.woff2                                     Noto Sans Regular           OFL_notosans.txt
+/assets/orea-v22/dance/CormorantGaramond-Regular.woff2           Cormorant Garamond Regular  OFL_cormorantgaramond.txt
+/assets/orea-v22/dance/CormorantGaramond-Italic.woff2            Cormorant Garamond Italic   OFL_cormorantgaramond.txt
+/assets/orea-v22/dance/DMSans-Regular.woff2                      DM Sans Regular             OFL_dmsans.txt
+/assets/orea-v22/dance/DMSans-Bold.woff2                         DM Sans Bold                OFL_dmsans.txt
+
+Copyright notices (as recorded in each font file):
+
+Imbue Thin (Imbue)
+  Copyright 2020 The Imbue Project Authors (https://github.com/Etcetera-Type-Co/Imbue)
+
+Noto Sans KR Thin (Noto Sans KR)
+  (c) 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
+
+Noto Sans JP Thin (Noto Sans JP)
+  (c) 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
+
+Noto Sans Regular (Noto Sans)
+  Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)
+
+Cormorant Garamond Regular, Cormorant Garamond Italic (Cormorant Garamond)
+  Copyright 2015 The Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)
+
+DM Sans Regular, DM Sans Bold (DM Sans)
+  Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
+
+License: SIL Open Font License, Version 1.1
+  This Font Software is licensed under the SIL Open Font License, Version 1.1.
+  The license is available with a FAQ at: https://openfontlicense.org
+
+Note: the font files served here are subset versions of the original fonts and remain
+licensed under the SIL Open Font License, Version 1.1.
