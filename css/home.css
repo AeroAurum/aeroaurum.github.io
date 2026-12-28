@@ -470,3 +470,29 @@ nav .site{display:none}
 .disco-all{margin:36px 0 0;border-top:1px solid var(--line)}
 .disco-all a{display:inline-flex;align-items:center;gap:10px;min-height:52px;font-size:clamp(14px,1.04vw,18px)}
 .disco-all a:hover{color:var(--rust)}
+
+/* V2.2.1 homepage ORE-A group entries (only ORE-A card; NEX-A / C-LAV untouched) */
+.world:first-child .names.orea-lines{grid-template-columns:repeat(3,max-content) minmax(max-content,1fr)}
+.orea-lines .nrow{display:contents}
+.orea-lines .nrow>*{white-space:nowrap}
+.orea-lines .nrow>:nth-child(2){grid-column:1}
+.orea-lines .nrow>:nth-child(3){grid-column:2}
+.orea-lines .nrow>:nth-child(4){grid-column:3}
+.orea-lines .nrow:nth-child(1)>*{grid-row:1}
+.orea-lines .nrow:nth-child(2)>*{grid-row:2}
+.orea-lines .nrow:nth-child(3)>*{grid-row:3}
+.orea-lines .grp{grid-column:4;justify-self:end;font-weight:400}
+.orea-lines a.grp{color:var(--rust);text-decoration:none}
+.orea-lines a.grp:hover,.orea-lines a.grp:focus-visible{color:var(--rust);text-decoration:underline;text-underline-offset:4px}
+.orea-lines .grp-static{color:rgba(25,27,31,.42);cursor:default;text-decoration:none}
+/* Narrow screens (<=740px, cards stacked; ORE-A text sits beside a thumbnail): group label above each row of names */
+@media(max-width:740px){
+ .world:first-child .names.orea-lines{grid-template-columns:repeat(3,max-content);row-gap:0}
+ .orea-lines .grp{grid-column:1 / -1;justify-self:start;line-height:22px}
+ .orea-lines .nrow:nth-child(1)>.grp{grid-row:1}
+ .orea-lines .nrow:nth-child(1)>:not(.grp){grid-row:2}
+ .orea-lines .nrow:nth-child(2)>.grp{grid-row:3;margin-top:8px}
+ .orea-lines .nrow:nth-child(2)>:not(.grp){grid-row:4}
+ .orea-lines .nrow:nth-child(3)>.grp{grid-row:5;margin-top:8px}
+ .orea-lines .nrow:nth-child(3)>:not(.grp){grid-row:6}
+}
