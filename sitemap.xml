@@ -966,4 +966,25 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.com/en/orea-dance.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.com/kr/orea-dance.html"/>
   </url>
+  <url>
+    <loc>https://aeroaurum.com/kr/orea-vocal.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.com/kr/orea-vocal.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.com/jp/orea-vocal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.com/en/orea-vocal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.com/kr/orea-vocal.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.com/jp/orea-vocal.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.com/kr/orea-vocal.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.com/jp/orea-vocal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.com/en/orea-vocal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.com/kr/orea-vocal.html"/>
+  </url>
+  <url>
+    <loc>https://aeroaurum.com/en/orea-vocal.html</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://aeroaurum.com/kr/orea-vocal.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://aeroaurum.com/jp/orea-vocal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aeroaurum.com/en/orea-vocal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aeroaurum.com/kr/orea-vocal.html"/>
+  </url>
 </urlset>
