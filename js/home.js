@@ -31,11 +31,13 @@ function soundUI(){
 function langLinks(){$$('.langs a').forEach(a=>{a.href='/'+({ko:'kr',ja:'jp',en:'en'})[a.dataset.lang]+'/'+location.search+(cur==='mia'?'':'#'+cur)})}
 /* sound: silent until someone asks for it */
 const A={};
-function track(k){if(!A[k]){const a=A[k]=new Audio('/assets/audio/'+k+'.mp3');a.loop=true;a.volume=0}return A[k]}
+/* V2.3.1 analytics hooks (no-op if /js/aa-metrics.js is absent; never throws) */
+function aaP(kind,args){try{if(window.aaPreview&&typeof window.aaPreview[kind]==='function')window.aaPreview[kind].apply(null,args);else(window.__aaPreviewQueue=window.__aaPreviewQueue||[]).push([kind,args])}catch(e){}}
+function track(k){if(!A[k]){const a=A[k]=new Audio('/assets/audio/'+k+'.mp3');a.loop=true;a.volume=0;a.addEventListener('timeupdate',()=>{if(cur===k)aaP('progress',['home',k,a.currentTime,a.duration])})}return A[k]}
 function ramp(a,to,ms,end){clearInterval(a._r);const from=a.volume,t0=performance.now();a._r=setInterval(()=>{const p=Math.min(1,(performance.now()-t0)/ms);a.volume=Math.max(0,Math.min(1,from+(to-from)*p));if(p===1){clearInterval(a._r);end&&end()}},30)}
 function hush(k,ms=700){const a=A[k];if(a&&!a.paused)ramp(a,0,ms,()=>{a.pause();a.currentTime=0})}
-function start(k){const a=track(k);ids.forEach(q=>q!==k&&hush(q));a.play().then(()=>{on&&cur===k?ramp(a,.9,700):hush(k,100)}).catch(()=>{if(cur===k){on=false;soundUI()}});tick()}
-function sound(v){on=v;on?start(cur):ids.forEach(k=>hush(k,450));soundUI();if(!on)$('#t-'+cur).style.setProperty('--p',0)}
+function start(k){const a=track(k);ids.forEach(q=>q!==k&&hush(q));a.play().then(()=>{if(on&&cur===k){ramp(a,.9,700);aaP('play',['home',k,'manual'])}else hush(k,100)}).catch(()=>{if(cur===k){on=false;soundUI()}});tick()}
+function sound(v){on=v;on?start(cur):ids.forEach(k=>hush(k,450));if(!on)aaP('stop',['home']);soundUI();if(!on)$('#t-'+cur).style.setProperty('--p',0)}
 function tick(){if(!on)return;const a=A[cur];if(a&&a.duration)$('#t-'+cur).style.setProperty('--p',(a.currentTime/a.duration).toFixed(4));requestAnimationFrame(()=>{clearTimeout(tick.t);tick.t=setTimeout(tick,60)})}
 let sw;
 function go(k,top){

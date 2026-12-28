@@ -227,13 +227,14 @@ const PAGE_LANG = (function(){ const d = document.documentElement.getAttribute("
     function setupMediaSession() {
       if (!("mediaSession" in navigator)) return;
       setMsHandler("play", () => {
+        aaTrigger = "media_session";
         const id = state.playingTrackId || (getTrack(state.activeTrackId).audioUrl ? state.activeTrackId : PREVIEW_ORDER[0]);
         if (id) playTrack(id);
       });
       setMsHandler("pause", () => pauseAudio());
       setMsHandler("stop", () => pauseAudio());
-      setMsHandler("previoustrack", () => { const id = previewNeighbours(state.playingTrackId || state.activeTrackId, -1); if (id) playTrack(id, true); });
-      setMsHandler("nexttrack", () => { const id = previewNeighbours(state.playingTrackId || state.activeTrackId, 1); if (id) playTrack(id, true); });
+      setMsHandler("previoustrack", () => { const id = previewNeighbours(state.playingTrackId || state.activeTrackId, -1); if (id) { aaTrigger = "media_session"; playTrack(id, true); } });
+      setMsHandler("nexttrack", () => { const id = previewNeighbours(state.playingTrackId || state.activeTrackId, 1); if (id) { aaTrigger = "media_session"; playTrack(id, true); } });
     }
 
     function updateMediaSession(track) {
@@ -255,7 +256,17 @@ const PAGE_LANG = (function(){ const d = document.documentElement.getAttribute("
       try { navigator.mediaSession.playbackState = state.isPlaying ? "playing" : "paused"; } catch (e) {}
     }
 
+    // V2.3.1 analytics hooks (no-op if /js/aa-metrics.js is absent; never throws)
+    let aaTrigger = "manual";
+    function aaP(kind, args) {
+      try {
+        if (window.aaPreview && typeof window.aaPreview[kind] === "function") window.aaPreview[kind].apply(null, args);
+        else (window.__aaPreviewQueue = window.__aaPreviewQueue || []).push([kind, args]);
+      } catch (e) {}
+    }
+
     function pauseAudio() {
+      aaP("pause", ["vocal", state.playingTrackId]);
       audioEl.pause();
       state.isPlaying = false;
       state.seqActive = false;
@@ -289,7 +300,10 @@ const PAGE_LANG = (function(){ const d = document.documentElement.getAttribute("
       }
       audioEl.currentTime = 0;
       state.playingTrackId = track.id;
+      const aaTrig = aaTrigger;
+      aaTrigger = "manual";
       audioEl.play().then(() => {
+        aaP("play", ["vocal", track.id, aaTrig]);
         state.isPlaying = true;
         updateMediaSession(track);
         updateHashCoordinate();
@@ -307,11 +321,13 @@ const PAGE_LANG = (function(){ const d = document.documentElement.getAttribute("
       }
       state.seqActive = true;
       state.seqIndex = 0;
+      aaTrigger = "sequence";
       const order = state.catalog.voiceDistanceMatrix.sequentialCompareOrder;
       playTrack(order[0], true);
     }
 
     audioEl.addEventListener("timeupdate", () => {
+      if (state.playingTrackId) aaP("progress", ["vocal", state.playingTrackId, audioEl.currentTime, audioEl.duration]);
       const range = document.getElementById("playerRange");
       const timeEl = document.getElementById("playerTime");
       if (audioEl.duration && isFinite(audioEl.duration)) {
@@ -333,10 +349,12 @@ const PAGE_LANG = (function(){ const d = document.documentElement.getAttribute("
     });
 
     audioEl.addEventListener("ended", () => {
+      if (state.playingTrackId) aaP("ended", ["vocal", state.playingTrackId, audioEl.duration]);
       if (state.seqActive) {
         const order = state.catalog.voiceDistanceMatrix.sequentialCompareOrder;
         if (state.seqIndex + 1 < order.length) {
           state.seqIndex += 1;
+          aaTrigger = "sequence";
           playTrack(order[state.seqIndex], true);
           return;
         }
